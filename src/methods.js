@@ -18,12 +18,23 @@ module.exports = {
     },
     version: '>=0.12.0'
   },
+  abortPrivateBroadcast: {
+    category: 'rawtransactions',
+    version: '>=0.1.0'
+  },
   abortRescan: {
     category: 'wallet',
     features: {
       multiwallet: '>=0.15.0'
     },
     version: '>=0.15.0'
+  },
+  addHdKey: {
+    category: 'wallet',
+    features: {
+      multiwallet: '>=0.15.0'
+    },
+    version: '>=0.1.0'
   },
   addMultiSigAddress: {
     category: 'wallet',
@@ -185,6 +196,10 @@ module.exports = {
     category: 'util',
     version: '>=0.12.0 <0.15.0'
   },
+  exportAsMap: {
+    category: 'network',
+    version: '>=0.1.0'
+  },
   finalizePsbt: {
     category: 'rawtransactions',
     version: '>=0.17.0'
@@ -328,6 +343,10 @@ module.exports = {
     category: 'blockchain',
     version: '>=0.23.0'
   },
+  getDescriptorActivity: {
+    category: 'blockchain',
+    version: '>=0.1.0'
+  },
   getDescriptorInfo: {
     category: 'util',
     version: '>=0.18.0'
@@ -366,6 +385,10 @@ module.exports = {
   getMempoolAncestors: {
     category: 'blockchain',
     version: '>=0.13.0'
+  },
+  getMempoolCluster: {
+    category: 'blockchain',
+    version: '>=0.1.0'
   },
   getMempoolDescendants: {
     category: 'blockchain',
@@ -413,6 +436,10 @@ module.exports = {
   getPrioritisedTransactions: {
     category: 'mempool',
     version: '>=26.0.0'
+  },
+  getPrivateBroadcastInfo: {
+    category: 'rawtransactions',
+    version: '>=0.1.0'
   },
   getRawChangeAddress: {
     category: 'wallet',
@@ -958,8 +985,20 @@ module.exports = {
     version: '>=0.5.0'
   },
   verifyTxOutProof: {
+    category: 'rawtransactions',
+    version: '>=0.11.0'
+  },
+  waitForBlock: {
     category: 'blockchain',
-    version: '>0.11.0'
+    version: '>=0.1.0'
+  },
+  waitForBlockHeight: {
+    category: 'blockchain',
+    version: '>=0.1.0'
+  },
+  waitForNewBlock: {
+    category: 'blockchain',
+    version: '>=0.1.0'
   },
   walletCreateFundedPsbt: {
     category: 'rawtransactions',
