@@ -1,6 +1,6 @@
 services:
   bitcoin-core:
-    image: bitcoin/bitcoin:28.0
+    image: pinheadmz/bitcoin:pr35182-ddefe4263b
     command:
       -fallbackfee=0.0002
       -printtoconsole
@@ -17,7 +17,7 @@ services:
     - 18443:18443
 
   bitcoin-core-multi-wallet:
-    image: bitcoin/bitcoin:28.0
+    image: pinheadmz/bitcoin:pr35182-ddefe4263b
     command:
       -fallbackfee=0.0002
       -printtoconsole
